@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot de Enfermedades Gastrointestinales</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <h1>GI Salud • Chat</h1>
+      <div class="status" id="status"></div>
+    </div>
+    <span class="badge">Info • No es diagnóstico</span>
+  </header>
+
+  <div class="pillbar" id="pillbar"></div>
+  <div id="chat" class="chat"></div>
+  <div class="notice">
+    ⚕️ Este chatbot ofrece <b>información general</b> sobre salud gastrointestinal y consejos educativos.
+    <span class="danger">No sustituye una consulta médica.</span>
+  </div>
+  <div class="inputbar">
+    <textarea id="input" placeholder="Escribe tu pregunta…"></textarea>
+    <button id="send">Enviar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
